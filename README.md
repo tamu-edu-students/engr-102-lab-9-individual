@@ -8,12 +8,12 @@ There is one deliverable for this individual assignment. Please submit the follo
 ## Small Functions
 This activity is meant to give you more experience writing functions. Name your file `small_functions.py` and include all of the following parts in **one** file.
 
-For all parts, include the function named **as specified** in your submission. Your program does NOT have to include output, however **you should test your functions on your own device before submitting to Gradescope**. For example, you might include several function calls and print the results. You may make multiple functions within any one of these problems as long as the main function is named accordingly. **Please comment out ALL `input()` statements before submitting.**
+For all parts, include the function named **as specified** in your submission. Your program does NOT have to include output, however **you should test your functions on your own device before submitting to Gradescope**. For example, you might include several function calls and print the results. You may make multiple functions within any one of these problems as long as the main function is named accordingly. ***Please comment out ALL `input()` statements before submitting.***
 
 <ol type="a">
 <li>Write a function named <code>parta</code> that takes in as a parameter one list of numbers and returns the minimum, median, and maximum value of the list, in that order.</li>
 <li>Write a function named <code>partb</code> that takes in as parameters two parallel lists: a list of times (in increasing order), and a list of distances traveled by that point in time. The function should return a new list that contains the velocity between consecutive time measurements. The new list should have a length of one less than the original lists.</li>
-<li>Write a function named <code>partc</code> that takes in as a parameter one list of numbers and determines if two of the numbers in the list add to 2029. If they do, return the product of the two numbers, otherwise return <code>False</code>.</li>
+<li>Write a function named <code>partc</code> that takes in as a parameter one list of numbers and determines if two of the numbers in the list add to 2030. If they do, return the product of the two numbers, otherwise return <code>False</code>.</li>
 <li>Write a function named <code>partd</code> that will take in as a parameter a positive integer <code>n</code> and determines if <code>n</code> can be calculated as the sum of 2 or more consecutive positive, even integers. If it can, return a list of the numbers, otherwise return <code>False</code>.</li>
 <li>Imagine that you have a spherical bead. In other words, a sphere with a cylindrical hole drilled through the middle:
     
@@ -64,4 +64,4 @@ So how do you calculate the volume? Piece it together using the graphical equati
 
 Have a question you don't see here? Email your instructor!
 
-Revised Fall 2025 SNR
+Revised Summer 2026 SNR
